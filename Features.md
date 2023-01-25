@@ -22,4 +22,4 @@
 
 ## Develop your own extension and plugins based on this one using the CurrenciesAPI !
 
-- For more information click [here] !(https://github.com/RGG200/Ascecia-Currencies/wiki/API)
+- For more information click [here](https://github.com/RGG200/Ascecia-Currencies/wiki/API) !
