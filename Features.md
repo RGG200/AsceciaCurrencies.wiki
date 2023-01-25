@@ -20,4 +20,6 @@
 
 - You can indeed see information about a currency or even look at all currencies in the server !
 
-## Develop your own extension and plugins based on this one using the CurrenciesAPI ! For more info click [here](https://github.com/RGG200/Ascecia-Currencies/wiki/API)
+## Develop your own extension and plugins based on this one using the CurrenciesAPI !
+
+- For more information click [here] !(https://github.com/RGG200/Ascecia-Currencies/wiki/API)
