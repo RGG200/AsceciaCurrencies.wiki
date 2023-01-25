@@ -10,6 +10,8 @@
 
 - To keep the power of your currency up you need to deposit ores for your currency. Don't worry you can get your ores back by withdrawing them.
 
+- Don't want your currency just delete it ! Don't worry it'll give all of the ores contained within back to you ( under the form of iron nuggets )
+
 ## Exchange Currencies easely with others !
 
 - You can pay other players with a currency ! This can create dynamic and diverse local and global economies in your Minecraft server
@@ -17,3 +19,5 @@
 ## See all the other currencies and their stats !
 
 - You can indeed see information about a currency or even look at all currencies in the server !
+
+## Develop your own extension and plugins based on this one using the CurrenciesAPI ! For more info click [here](https://github.com/RGG200/Ascecia-Currencies/wiki/API)
