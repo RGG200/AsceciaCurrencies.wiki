@@ -10,26 +10,28 @@
 
 ## Methods
 
-### CurrencyCreate(name)
+### Currencies.Create(Player p, String name)
 
-### CurrencyDelete 
+### Currencies.Delete(name)
 
-### CurrencyDeposit
+### Currencies.Deposit()
 
-### CurrencyMint
+### Currencies.Mint()
 
-### CurrencyPay
+### Currencies.Pay()
 
-### CurrencyRemove
+### Currencies.Remove()
 
-### CurrencyAdd
+### Currencies.Add()
 
-### CurrencyInfo
+### Currencies.Info()
 
-### CurrencyList
+### Currencies.List()
 
-### CurrencyWithdraw
+### Currencies.Withdraw()
 
-### CurrencyWallet
+### Currencies.Wallet()
 
-### Currency
+### Currencies.get()
+
+### Currencies.set()
