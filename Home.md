@@ -2,12 +2,12 @@
 
 ## User's Guide
 
-- [Commands]
+- [Commands](https://github.com/RGG200/Ascecia-Currencies/wiki/Commands)
 
-- [Permissions]
+- [Permissions](https://github.com/RGG200/Ascecia-Currencies/wiki/Permissions)
 
-- [Features]
+- [Features](https://github.com/RGG200/Ascecia-Currencies/wiki/Features)
 
 ## Developer's guide
 
-- [Built-in API]
+- [Built-in API](https://github.com/RGG200/Ascecia-Currencies/wiki/API)
