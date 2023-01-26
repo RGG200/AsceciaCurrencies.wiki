@@ -46,22 +46,22 @@
 - Gets a value from the currency's stats.
 
 - The different stats:
- - "amount", the amount of currency available on the market
- - "power", the power of the currency
+   - "amount", the amount of currency available on the market
+   - "power", the power of the currency
  - "total-value", the value of the currency in iron nuggets.
- - "author", author of the currency
- - "peers", number of users of the currency
- - "economic-activity", the dynamic of the currency
- - "economic-development", how developed a currency is
+   - "author", author of the currency
+   - "peers", number of users of the currency
+   - "economic-activity", the dynamic of the currency
+   - "economic-development", how developed a currency is
 
 ## Currencies.set(String name, String path, Object value)
 - Set a value in the currency's stats to what you put in.
 
 - The type of the different stats (important if you don't set the value to the right type it might break something!):
- - - "amount", double
- - - "power", double
- - "total-value", double
- - "author", String
- - "peers", int
- - "economic-activity", double
- - "economic-development", double
+   - "amount", double
+   - "power", double
+   - "total-value", double
+   - "author", String
+   - "peers", int
+   - "economic-activity", double
+   - "economic-development", double
