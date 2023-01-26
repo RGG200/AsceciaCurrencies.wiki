@@ -21,9 +21,10 @@
 - Creates a certain amount of currency.
 
 ## Currencies.Pay(Player p, Player Target, String name, String stramount)
-- Transfers money fy
+- Transfers money from player to player
 
 ## Currencies.Remove(Player p, String name)
+
 
 ## Currencies.Add(Player p, String name)
 
