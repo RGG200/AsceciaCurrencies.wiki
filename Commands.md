@@ -17,3 +17,9 @@
 
 ### /currencies list
 - This is gonna give you a list of all currencies available !
+
+### /currencies wallet
+- Want to know how much of each currency you own ? No problem ! Just use this and it'll show you everything right away !
+
+### /currencies withdraw (amount)
+- Getting low on ores and want to get some back ? Just use this command and it will give you iron nuggets according to the value of the currency and the amount you put in.
