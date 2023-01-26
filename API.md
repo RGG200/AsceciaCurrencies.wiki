@@ -10,4 +10,26 @@
 
 ## Methods
 
-### CurrencyCreate (nam
+### CurrencyCreate(name)
+
+### CurrencyDelete 
+
+### CurrencyDeposit
+
+### CurrencyMint
+
+### CurrencyPay
+
+### CurrencyRemove
+
+### CurrencyAdd
+
+### CurrencyInfo
+
+### CurrencyList
+
+### CurrencyWithdraw
+
+### CurrencyWallet
+
+### Currency
