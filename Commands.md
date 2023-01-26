@@ -11,6 +11,8 @@
 
 ### /currencies mint (amount)
 - This command allows you to mint a certain amount of currency for people to exchange !
+### /currencies pay (player) (name) (amount)
+- It's good and all having a currency but it's better when you can buy stuff with it ! am I not right ? Well anyway just use this command and you'll be buying stuff from other players in no time !
 
 ### /currencies info (name)
 - This command allows you to get info about a currency.
