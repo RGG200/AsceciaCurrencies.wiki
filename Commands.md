@@ -23,3 +23,7 @@
 
 ### /currencies withdraw (amount)
 - Getting low on ores and want to get some back ? Just use this command and it will give you iron nuggets according to the value of the currency and the amount you put in.
+
+### /currencies forcedelete (name) 
+
+- Someone created a currency in your server that isn't used anymore ? just delete it using this !
