@@ -6,14 +6,6 @@
 
 ## Setup
 
-- First download the plugin then put the jar file in your project then when making a class that uses the API write this line of code
-
-import me.rgn.ascecia-currencies.CurrenciesAPI.*;
-
-Finally write this line of code 
-
-CurrenciesAPI (insert name here) = new CurrenciesAPI();
-
-and you should be go to go !
+- First download the plugin then put the jar file in your project then when making a class that uses the API write this line of code import me.rgn.ascecia-currencies.CurrenciesAPI.*; Finally write this line of code CurrenciesAPI (insert name here) = new CurrenciesAPI(); and you should be go to go !
 
 ## Methods
