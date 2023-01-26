@@ -1,4 +1,4 @@
-## Currencies Commands
+# Currencies Commands
 
 ### /currencies create (name)
 - This command allows you to create you own currency.
