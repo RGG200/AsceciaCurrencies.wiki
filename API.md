@@ -14,24 +14,24 @@
 
 ### Currencies.Delete(name)
 
-### Currencies.Deposit()
+### Currencies.Deposit(Player p)
 
-### Currencies.Mint()
+### Currencies.Mint(Player p)
 
-### Currencies.Pay()
+### Currencies.Pay(Player p, Player Target, String name, String stramount)
 
-### Currencies.Remove()
+### Currencies.Remove(Player p, String name)
 
-### Currencies.Add()
+### Currencies.Add(Player p, String name)
 
-### Currencies.Info()
+### Currencies.Info(Player p, String name)
 
-### Currencies.List()
+### Currencies.List(Player p)
 
-### Currencies.Withdraw()
+### Currencies.Withdraw(Player p, String name, String stramount)
 
-### Currencies.Wallet()
+### Currencies.Wallet(Player p)
 
-### Currencies.get()
+### Currencies.get(String name, String path)
 
-### Currencies.set()
+### Currencies.set(String name, String path)
