@@ -20,7 +20,7 @@
 
 ## See all the other currencies and their stats !
 
-- You can indeed see information about a currency or even look at all currencies in the server !
+- You can indeed see information about a currency or even look at a list of all currencies in your server !
 
 ## Develop your own extension and plugins based on this one using the CurrenciesAPI !
 
