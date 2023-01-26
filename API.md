@@ -9,14 +9,19 @@
 # Methods
 
 ## Currencies.Create(Player p, String name)
+- Creates a currency, name is the name of the currency
 
 ## Currencies.Delete(name)
+- Deletes a currency.
 
 ## Currencies.Deposit(Player p)
+- Deposit an amount of ores that the player's holding
 
 ## Currencies.Mint(Player p)
+- Creates a certain amount of currency.
 
 ## Currencies.Pay(Player p, Player Target, String name, String stramount)
+- Transfers money fy
 
 ## Currencies.Remove(Player p, String name)
 
