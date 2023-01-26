@@ -48,7 +48,7 @@
 - The different stats:
    - "amount", the amount of currency available on the market
    - "power", the power of the currency
- - "total-value", the value of the currency in iron nuggets.
+   - "total-value", the value of the currency in iron nuggets.
    - "author", author of the currency
    - "peers", number of users of the currency
    - "economic-activity", the dynamic of the currency
