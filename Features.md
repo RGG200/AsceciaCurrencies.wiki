@@ -1,5 +1,3 @@
-# Features
-
 ## Create your own currencies !
 
 - Instead of exchanging stuff with gold, iron or with dollars, create your own currency and use it to exchange stuff with instead !
