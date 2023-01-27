@@ -1,1 +1,1 @@
-- If you want to support me you can always give a donation 🙂. Thank you !
+- Thanks for using Ascecia Currencies ! Please leave feedback to help me make the plugin better !
