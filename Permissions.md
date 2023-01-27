@@ -1,7 +1,7 @@
 ## The different permissions
 
 ### For players
-- The permission is ascecia-currencies.player
+- The permission is asceciacurrencies.player
 
 ### for admins
-- The permission is ascecia-currencies.admin
+- The permission is asceciacurrencies.admin
