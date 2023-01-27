@@ -57,7 +57,7 @@
 ## Currencies.set(String name, String path, Object value)
 - Set a value in the currency's stats to what you put in.
 
-- The type of the different stats (important if you don't set the value to the right type it might break something!):
+- The type of the different stats (important if you don't set the value to the right type it might break something ! ):
    - "amount", double
    - "power", double
    - "total-value", double
