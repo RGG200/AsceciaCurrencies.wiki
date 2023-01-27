@@ -8,7 +8,7 @@
 
 - To keep the power of your currency up you need to deposit ores for your currency. Don't worry you can get your ores back by withdrawing them.
 
-- Don't want your currency just delete it ! Don't worry it'll give all of the ores contained within back to you ( under the form of iron nuggets )
+- Don't want your currency anymore ? just delete it ! Don't worry it'll give all of the ores contained within back to you ( under the form of iron nuggets )
 
 ## Exchange Currencies easely with others !
 
