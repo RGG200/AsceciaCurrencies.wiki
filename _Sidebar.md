@@ -1,1 +1,1 @@
-Ascecia Currencies
+- If you want to support me you can always make a donation, Thank you !!!
