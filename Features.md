@@ -1,3 +1,6 @@
+## A multilungual plugin
+- You can chose between english and french for the language of the plugin ( english default ) just go in the languageconfig.yml and set language to en-us or fr-FR
+
 ## Create your own currencies !
 
 - Instead of exchanging stuff with gold, iron or with dollars, create your own currency and use it to exchange stuff with instead !
