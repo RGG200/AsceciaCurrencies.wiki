@@ -16,8 +16,6 @@
 
 - In addition to that the more your currency is exchanged the higher its power is gonna be. Although it's a double edge sword, as if you mint to much currency the value is going to plummet and if people withdraw their amounts of your currency to quickly the same thing is going to happen. So be careful !
 
-- Finally this plugin has a built in development system. This means that the more time your currency is in the market the higher its value is going to be.
-
 ## See all the other currencies and their stats !
 
 - You can indeed see information about a currency or even look at a list of all currencies in your server !
