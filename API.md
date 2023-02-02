@@ -4,7 +4,9 @@
 
 # Setup
 
-- First download the plugin then put the jar file in your project then when making a class that uses the API write this line of code import me.rgn.asceciacurrencies.CurrenciesAPI.*; Finally write this line of code CurrenciesAPI (insert name here) = new CurrenciesAPI(); and you should be go to go !
+- First download the plugin then put the jar file in your project.
+- then when making a class that uses the API write this line of code: ```import me.rgn.asceciacurrencies.CurrenciesAPI.*;```
+- Finally write this line of code: ```CurrenciesAPI (insert name here) = new CurrenciesAPI(); and you should be go to go ! ```
 
 # Methods
 
@@ -21,10 +23,12 @@
 - Creates a certain amount of currency.
 
 ## CurrenciesMethods.Pay(Player p, Player Target, String name, String stramount)
-- Transfers money from player to player: Target is the player receiving money.
+- Transfers money from player to player
+- Target is the player receiving money.
 
 ## CurrenciesMethods.Remove(Player p, String stramount)
-- Removes an amount of currency from the player: stramount is the amount just put it in a string.
+- Removes an amount of currency from the player
+- stramount is the amount just put it in a string.
 
 
 ## CurrenciesMethods.Add(Player p, String stramount)
