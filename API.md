@@ -11,19 +11,19 @@
 
 # Methods
 
-### CurrenciesConfig.get().getDouble(String path)
+### currenciesConfig.get().getDouble(String path)
 
 - Allows to get a Double value from the config
 
-### CurrenciesConfig.get().getString(String path)
+### currenciesConfig.get().getString(String path)
 
 - Allows to get a String from the config
 
-### CurrenciesConfig.get().getInt(String path)
+### currenciesConfig.get().getInt(String path)
 
 - Allows to get an Int from the config
 
-### PlayersConfig.get().getDouble/getInt/getString/getBoolean(String path)
+### playersConfig.get().getDouble/getInt/getString/getBoolean(String path)
 
 - Allows to get a value from the config
 
