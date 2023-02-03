@@ -11,9 +11,7 @@
 
 # Methods
 
-## CurrenciesConfig
-
-#### CurrenciesConfig.get().getDouble(String path)
+### CurrenciesConfig.get().getDouble(String path)
 
 - Allows to get a Double value from the config
 
@@ -25,7 +23,6 @@
 
 - Allows to get an Int from the config
 
-## CurrenciesMethods
 ### CurrenciesMethods.Create(Player p, String name)
 - Creates a currency, name is the name of the currency.
 
