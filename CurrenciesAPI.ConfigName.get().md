@@ -15,7 +15,7 @@ for(String cu : CurrenciesConfig.get().getKeys(false){
  
    if(CurrenciesConfig.get().contains(cu + ".author")){
 //code here
-}
+   }
 }
 ```
 
