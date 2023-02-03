@@ -10,16 +10,23 @@
 `if(CurrenciesConfig.get().contains("oku.author"){//Code here}`
 
 - Checking every single parent key for something
-`for(String cu : CurrenciesConfig.get().getKeys(false){
-if(CurrenciesConfig.get().contains(cu + ".author")){//code here}
-}`
+```
+for(String cu : CurrenciesConfig.get().getKeys(false){
+
+if(CurrenciesConfig.get().contains(cu + ".author")){
+//code here
+}
+}
+```
 
 - Checking for every single key for something 
 ```
 for(String au : CurrenciesConfig.get().getKeys(true){
 
-String author =CurrenciesConfig.get().getString(au);
+String author = CurrenciesConfig.get().getString(au);
 
-if(author.equals("RGn2"){}
+if(author.equals("RGn2"){
+
+}
 }
 ```
