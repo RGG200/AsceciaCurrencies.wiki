@@ -8,5 +8,6 @@
 
 - Checking if a variable exists in the config
 `if(CurrenciesConfig.get().contains("oku.author"){
+
     //Code here
 }`
