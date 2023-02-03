@@ -13,7 +13,7 @@
 
 ## CurrenciesConfig
 
-### CurrenciesConfig.get().getDouble(String path)
+#### CurrenciesConfig.get().getDouble(String path)
 
 - Allows to get a Double value from the config
 
