@@ -15,9 +15,15 @@
 
 ### CurrenciesConfig.get().getDouble(String path)
 
+- Allows to get a Double value from the config
+
 ### CurrenciesConfig.get().getString(String path)
 
+- Allows to get a String from the config
+
 ### CurrenciesConfig.get().getInt(String path)
+
+- Allows to get an Int from the config
 
 ## CurrenciesMethods
 ### CurrenciesMethods.Create(Player p, String name)
