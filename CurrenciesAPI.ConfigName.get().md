@@ -12,8 +12,8 @@
 - Checking every single parent key for something
 ```
 for(String cu : CurrenciesConfig.get().getKeys(false){
-
-if(CurrenciesConfig.get().contains(cu + ".author")){
+ 
+   if(CurrenciesConfig.get().contains(cu + ".author")){
 //code here
 }
 }
@@ -23,10 +23,10 @@ if(CurrenciesConfig.get().contains(cu + ".author")){
 ```
 for(String au : CurrenciesConfig.get().getKeys(true){
 
-String author = CurrenciesConfig.get().getString(au);
+   String author = CurrenciesConfig.get().getString(au);
 
-if(author.equals("RGn2"){
+   if(author.equals("RGn2"){
 
-}
+   }
 }
 ```
