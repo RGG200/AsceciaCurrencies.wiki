@@ -15,7 +15,11 @@ if(CurrenciesConfig.get().contains(cu + ".author")){//code here}
 }`
 
 - Checking for every single key for something 
-`for(String au : CurrenciesConfig.get().getKeys(true){
+```
+for(String au : CurrenciesConfig.get().getKeys(true){
+
 String author =CurrenciesConfig.get().getString(au);
+
 if(author.equals("RGn2"){}
-}`
+}
+```
