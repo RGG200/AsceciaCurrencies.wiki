@@ -23,6 +23,10 @@
 
 - Allows to get an Int from the config
 
+### PlayersConfig.get().getDouble/getInt/getString/getBoolean(String path)
+
+- Allows to get a value from the config
+
 ### CurrenciesMethods.Create(Player p, String name)
 - Creates a currency, name is the name of the currency.
 
