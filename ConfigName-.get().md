@@ -7,8 +7,4 @@
 `String author = CurrenciesConfig.get().getString("oku.author")`
 
 - Checking if a variable exists in the config
-`if(CurrenciesConfig.get().contains("oku.author"){
-
-    //Code here
-
-}`
+`if(CurrenciesConfig.get().contains("oku.author"){//Code here}`
