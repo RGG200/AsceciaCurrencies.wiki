@@ -11,7 +11,7 @@
 
 # Methods
 
-- Disclamer: put (CurrenciesAPI/whatever the name of your istance is). for these methods like this 'cAPI.currency.create(p, "oku");
+- Disclamer: put (CurrenciesAPI/whatever the name of your istance is). for these methods like this `cAPI.currency.create(p, "oku");`
 
 ### currenciesConfig.get().getDouble(String path)
 
