@@ -11,6 +11,8 @@
 
 # Methods
 
+- Disclamer: put (CurrenciesAPI/whatever the name of your istance is). for these methods like this 'cAPI.currency.create(p, "oku");
+
 ### currenciesConfig.get().getDouble(String path)
 
 - Allows to get a Double value from the config
@@ -27,37 +29,37 @@
 
 - Allows to get a value from the config
 
-### CurrenciesMethods.Create(Player p, String name)
+### currency.Create(Player p, String name)
 - Creates a currency, name is the name of the currency.
 
 ### CurrenciesMethods.Delete(name)
 - Deletes a currency.
 
-### CurrenciesMethods.Deposit(Player p)
+### currency.Deposit(Player p)
 - Deposit an amount of ores that the player's holding.
 
-### CurrenciesMethods.Mint(Player p)
+### currency.Mint(Player p)
 - Creates a certain amount of currency.
 
-### CurrenciesMethods.Pay(Player p, Player Target, String name, String stramount)
+### currency.Pay(Player p, Player Target, String name, String stramount)
 - Transfers money from player to player
 - Target is the player receiving money.
 
-### CurrenciesMethods.Remove(Player p, String stramount)
+### currency.Remove(Player p, String stramount)
 - Removes an amount of currency from the player
 - stramount is the amount just put it in a string.
 
-### CurrenciesMethods.Add(Player p, String stramount)
+### currency.Add(Player p, String stramount)
 - Gives an amount of currency to the player.
 
-### CurrenciesMethods.Info(Player p, String name)
+### currency.Info(Player p, String name)
 - Shows info to the player about a currency.
 
-### CurrenciesMethods.List(Player p)
+### currency.List(Player p)
 - Shows a list of all currencies available.
 
-### CurrenciesMethods.Withdraw(Player p, String name, String stramount)
+### currency.Withdraw(Player p, String name, String stramount)
 - Withdraws the amount specified times the power of the currency of iron nuggets.
 
-### CurrenciesMethods.Wallet(Player p)
+### currency.Wallet(Player p)
 - Shows the balance of the player with every currency.
