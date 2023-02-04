@@ -13,21 +13,10 @@
 
 - Disclamer: put (CurrenciesAPI/whatever the name of your istance is). for these methods like this `cAPI.currency.create(p, "oku");`
 
-### currenciesConfig.get().getDouble(String path)
+## For Configs
+- the plugin has 3 custom configuration files currenciesConfig, playersConfig and languageConfig. to access them just put `CurrenciesAPI.configname`.
 
-- Allows to get a Double value from the config
-
-### currenciesConfig.get().getString(String path)
-
-- Allows to get a String from the config
-
-### currenciesConfig.get().getInt(String path)
-
-- Allows to get an Int from the config
-
-### playersConfig.get().getDouble/getInt/getString/getBoolean(String path)
-
-- Allows to get a value from the config
+- for more information about config files and how to use them go to [This link](https://www.spigotmc.org/wiki/config-files/)
 
 ### currency.Create(Player p, String name)
 - Creates a currency, name is the name of the currency.
