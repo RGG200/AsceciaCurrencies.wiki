@@ -16,39 +16,42 @@
 ## For Configs
 - the plugin has 3 custom configuration files currenciesConfig, playersConfig and languageConfig. to access them just put `CurrenciesAPI.configname`.
 
-- for more information about config files and how to use them go to [This link](https://www.spigotmc.org/wiki/config-files/)
+- for more information about config files and how to use them go to [This link](https://www.spigotmc.org/wiki/config-files/) and do additionnal research.
 
-### currency.Create(Player p, String name)
+### currency.create(Player p, String name)
 - Creates a currency, name is the name of the currency.
 
-### CurrenciesMethods.Delete(name)
-- Deletes a currency.
+### currency.forceDelete(Player p, String name)
+- Deletes a currency without asking.
 
-### currency.Deposit(Player p)
+### currency.delete(Player p, String name)
+- Deletes a currency if you are the author.
+
+### currency.deposit(Player p)
 - Deposit an amount of ores that the player's holding.
 
-### currency.Mint(Player p)
+### currency.mint(Player p)
 - Creates a certain amount of currency.
 
-### currency.Pay(Player p, Player Target, String name, String stramount)
+### currency.pay(Player p, Player Target, String name, String stramount)
 - Transfers money from player to player
 - Target is the player receiving money.
 
-### currency.Remove(Player p, String stramount)
+### currency.remove(Player p, String stramount)
 - Removes an amount of currency from the player
 - stramount is the amount just put it in a string.
 
-### currency.Add(Player p, String stramount)
+### currency.add(Player p, String stramount)
 - Gives an amount of currency to the player.
 
-### currency.Info(Player p, String name)
+### currency.info(Player p, String name)
 - Shows info to the player about a currency.
 
-### currency.List(Player p)
+### currency.list(Player p)
 - Shows a list of all currencies available.
 
-### currency.Withdraw(Player p, String name, String stramount)
+### currency.withdraw(Player p, String name, String stramount)
 - Withdraws the amount specified times the power of the currency of iron nuggets.
 
-### currency.Wallet(Player p)
+### currency.wallet(Player p)
 - Shows the balance of the player with every currency.
