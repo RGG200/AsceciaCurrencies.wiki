@@ -8,6 +8,8 @@
 
 - [Features](https://github.com/RGG200/Ascecia-Currencies/wiki/Features)
 
+-[Planned features]()
+
 ## Developer's guide
 
 - [Built-in API](https://github.com/RGG200/Ascecia-Currencies/wiki/API)
