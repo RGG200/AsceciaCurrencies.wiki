@@ -8,7 +8,7 @@
 
 - [Features](https://github.com/RGG200/Ascecia-Currencies/wiki/Features)
 
-- [Planned features]()
+- [Planned features](https://github.com/RGG200/Ascecia-Currencies/wiki/Planned-Features)
 
 ## Developer's guide
 
