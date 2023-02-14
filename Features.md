@@ -17,7 +17,7 @@
 
 - You can pay other players with a currency ! This can create dynamic and diverse local and global economies in your Minecraft server !
 
-- In addition to that the more your currency is exchanged the higher its power is gonna be. Although it's a double edge sword, as if you mint to much currency the value is going to plummet and if people withdraw their amounts of your currency to quickly the same thing is going to happen. So be careful !
+- In addition to that the more your currency is exchanged the higher its power is gonna be. Although it's a double edge sword, as if you mint to much currency the value is going too plummet and if people withdraw their amounts of your currency to quickly the same thing is going to happen. So be careful !
 
 ## See all the other currencies and their stats !
 
