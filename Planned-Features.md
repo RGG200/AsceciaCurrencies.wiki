@@ -1,3 +1,5 @@
-# A brand new web interface to track your currencies' stats
+# New languags supported !
 
-- You heard that right, i'm planning to make a web interface for the plugin for you to be able to easely lookup stats even if you're not connected in your minecraft server !
+- Yes, I will probably add new languages pretty soon, I think I can easily add languages such as Spanish and Arabic ! 
+Asta luego !
+! أراكم لاحقا 
