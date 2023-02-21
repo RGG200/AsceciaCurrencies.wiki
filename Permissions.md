@@ -19,3 +19,6 @@
 ### for admins
 #### asceciacurrencies.admin.forcemanage
 - Allows you to forcebly delete a currency ( later it will allow you to create multiple currencies )
+
+## Pro tip
+- Instead of typing every permission manually if you want the player to have all the player permissions just put asceciacurrencies.player.*
