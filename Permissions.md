@@ -1,7 +1,21 @@
 ## The different permissions
 
 ### For players
-- The permission is asceciacurrencies.player
+#### asceciacurrencies.player.manage
+- Allows for the creation and deletion of a player's currency
+
+#### asceciacurrencies.player.infos
+- Allows the player to lookup information about other people's currencies as well as see their wallet
+
+#### asceciacurrencies.player.withdraw
+- Allows the player to withdraw an amount of currency and turn them back into ores
+
+#### asceciacurrencies.player.mint
+- Allows a player to mint an amount of their currency
+
+#### asceciacurrencies.player.deposit
+- Allows a player to deposit ores in their currency
 
 ### for admins
-- The permission is asceciacurrencies.admin
+#### asceciacurrencies.admin.forcemanage
+- Allows you to forcebly delete a currency ( later it will allow you to create multiple currencies )
