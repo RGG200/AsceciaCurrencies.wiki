@@ -5,7 +5,7 @@
 - Allows for the creation and deletion of a player's currency
 
 #### asceciacurrencies.player.infos
-- Allows the player to lookup information about other people's currencies as well as see their wallet
+- Allows the player to lookup information about other people's currencies.
 
 #### asceciacurrencies.player.withdraw
 - Allows the player to withdraw an amount of currency and turn them back into ores
@@ -15,6 +15,9 @@
 
 #### asceciacurrencies.player.deposit
 - Allows a player to deposit ores in their currency
+
+#### asceciacurrencies.player.wallet
+- Allows the player to see their wallet.
 
 ### for admins
 #### asceciacurrencies.admin.forcemanage
