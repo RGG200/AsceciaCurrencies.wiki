@@ -33,7 +33,7 @@
 ### currency.mint(Player p, double amount)
 - Creates a certain amount of currency.
 
-### currency.pay(Player p, Player Target, String name, double amount)
+### currency.pay(Player p, Player target, String name, double amount)
 - Transfers money from player to player
 - Target is the player receiving money.
 
