@@ -14,7 +14,7 @@
 - Disclamer: put (CurrenciesAPI/whatever the name of your istance is). for these methods like this `cAPI.currency.create(p, "oku");`
 
 ## For Configs
-- the plugin has 3 custom configuration files currenciesConfig, playersConfig and languageConfig. to access them just put `CurrenciesAPI.configname`.
+- the plugin has 3 custom configuration files currenciesConfig, playersConfig and languageConfig. to access them just put `cAPI.configname.` for exemple
 
 - for more information about config files and how to use them go to [This link](https://www.spigotmc.org/wiki/config-files/) and do additionnal research.
 
@@ -30,18 +30,20 @@
 ### currency.deposit(Player p)
 - Deposit an amount of ores that the player's holding.
 
-### currency.mint(Player p)
+### currency.mint(Player p, double amount)
 - Creates a certain amount of currency.
 
-### currency.pay(Player p, Player Target, String name, String stramount)
+### currency.pay(Player p, Player Target, String name, double amount)
 - Transfers money from player to player
 - Target is the player receiving money.
 
-### currency.remove(Player p, String stramount)
+### currency.remove(Player p, double amount)
 - Removes an amount of currency from the player
-- stramount is the amount just put it in a string.
 
-### currency.add(Player p, String stramount)
+### currency.rename(Player p, String newName)
+- Renames a currency
+
+### currency.add(Player p, double amount)
 - Gives an amount of currency to the player.
 
 ### currency.info(Player p, String name)
@@ -50,7 +52,7 @@
 ### currency.list(Player p)
 - Shows a list of all currencies available.
 
-### currency.withdraw(Player p, String name, String stramount)
+### currency.withdraw(Player p, String name, double amount)
 - Withdraws the amount specified times the power of the currency of iron nuggets.
 
 ### currency.wallet(Player p)
