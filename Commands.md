@@ -3,6 +3,9 @@
 ### /currencies create (name)
 - This command allows you to create you own currency.
 
+### /currencies rename (name)
+- Renames a currency
+
 ### /currencies delete (name)
 - This one allows you to delete your currency.
 
