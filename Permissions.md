@@ -19,6 +19,9 @@
 #### asceciacurrencies.player.wallet
 - Allows the player to see their wallet.
 
+#### asceciacurrencies.player.rename
+- Allows the player to rename their currency
+
 ### for admins
 #### asceciacurrencies.admin.forcemanage
 - Allows you to forcebly delete a currency ( later it will allow you to create multiple currencies )
