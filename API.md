@@ -11,7 +11,7 @@
 
 # Methods
 
-- Disclamer: put (CurrenciesAPI/whatever the name of your istance is). for these methods like this `cAPI.currency.create(p, "oku");`
+- Disclamer: put (CurrenciesAPI/whatever the name of your instance is). for these methods like this `cAPI.currency.create(p, "oku");`
 
 ## For Configs
 - the plugin has 3 custom configuration files currenciesConfig, playersConfig and languageConfig. to access them just put `cAPI.configname.` for exemple
@@ -21,14 +21,14 @@
 ### currency.create(Player p, String name)
 - Creates a currency, name is the name of the currency.
 
-### currency.forceDelete(Player p, String name)
+### currency.forceDelete(String name)
 - Deletes a currency without asking.
 
 ### currency.delete(Player p, String name)
 - Deletes a currency if you are the author.
 
 ### currency.deposit(Player p)
-- Deposit an amount of ores that the player's holding.
+- Deposits an amount of ores that the player's holding.
 
 ### currency.mint(Player p, double amount)
 - Creates a certain amount of currency.
@@ -53,7 +53,7 @@
 - Shows a list of all currencies available.
 
 ### currency.withdraw(Player p, String name, double amount)
-- Withdraws the amount specified times the power of the currency of iron nuggets.
+- Withdraws the amount specified times the power of the currency and give ores to the player accordingly.
 
 ### currency.wallet(Player p)
 - Shows the balance of the player with every currency.
