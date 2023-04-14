@@ -22,6 +22,9 @@
 #### asceciacurrencies.player.rename
 - Allows the player to rename their currency
 
+#### asceciacurrencies.player.top
+- Allows the player to see the leaderboard
+
 ### for admins
 #### asceciacurrencies.admin.forcemanage
 - Allows you to forcebly delete a currency ( later it will allow you to create multiple currencies )
