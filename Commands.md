@@ -43,6 +43,9 @@
 
 - Change Language, Change de Langue ! (list of languages: en-us, fr-FR, es-ES)
 
+### /currencies top (all/one) 
+
+- Leaderboard !
 
 ### /currencies ore (name) (value)
 
