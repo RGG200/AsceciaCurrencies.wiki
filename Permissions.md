@@ -26,5 +26,15 @@
 #### asceciacurrencies.admin.forcemanage
 - Allows you to forcebly delete a currency ( later it will allow you to create multiple currencies )
 
+#### asceciacurrencies.admin.reload-config
+- Reload config !
+
+#### asceciacurrencies.admin.language
+- Change language.
+
+#### asceciacurrencies.admin.ore
+- Change the ores' prices !
+
+
 ## Pro tip
 - Instead of typing every permission manually if you want the player to have all the player permissions just put asceciacurrencies.player.*
