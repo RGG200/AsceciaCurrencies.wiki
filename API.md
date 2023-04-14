@@ -21,7 +21,7 @@
 ### currency.create(Player p, String name)
 - Creates a currency, name is the name of the currency.
 
-### currency.forceDelete(String name)
+### currency.forceDelete(String name, sender s)
 - Deletes a currency without asking.
 
 ### currency.delete(Player p, String name)
@@ -55,5 +55,17 @@
 ### currency.withdraw(Player p, String name, double amount)
 - Withdraws the amount specified times the power of the currency and give ores to the player accordingly.
 
+### currency.top(Boolean all, String name, Player p)
+- Shows the balance of the player with every currency.
+
 ### currency.wallet(Player p)
+- Shows the balance of the player with every currency.
+
+### currency.reloadConfig(sender s)
+- Shows the balance of the player with every currency.
+
+### currency.ore(sender s)
+- Shows the balance of the player with every currency.
+
+### currency.language(sender s)
 - Shows the balance of the player with every currency.
