@@ -64,8 +64,8 @@
 ### currency.reloadConfig(sender s)
 - Shows the balance of the player with every currency.
 
-### currency.ore(sender s)
-- Shows the balance of the player with every currency.
+### currency.ore(String ore, sender s)
+- sets ore prices.
 
-### currency.language(sender s)
-- Shows the balance of the player with every currency.
+### currency.language(String language, sender s)
+- sets language.
