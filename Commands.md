@@ -32,3 +32,18 @@
 ### /currencies forcedelete (name) 
 
 - Someone created a currency in your server that isn't used anymore ? just delete it using this !
+
+
+### /currencies config reload
+
+- Reload the config !
+
+
+### /currencies language (name) 
+
+- Change Language, Change de Langue ! (list of languages: en-us, fr-FR, es-ES)
+
+
+### /currencies ore (name) (value)
+
+- Change the ores' prices with this (list of ores: (iron/gold)_(nugget/ingot), (iron/gold/coal/diamond/netherite)_block, netherite_scrap)
