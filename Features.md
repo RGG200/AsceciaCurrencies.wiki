@@ -13,7 +13,7 @@
 
 - Don't want your currency anymore ? just delete it ! Don't worry it'll give all of the ores contained within back to you ( in the order: diamond block, emerald block, gold block, diamond, emerald, gold ingot, iron ingot )
 
-## Exchange Currencies easely with others !
+## Exchange Currencies easily with others !
 
 - You can pay other players with a currency ! This can create dynamic and diverse local and global economies in your Minecraft server !
 
@@ -22,6 +22,14 @@
 ## See all the other currencies and their stats !
 
 - You can indeed see information about a currency or even look at a list of all currencies in your server !
+
+## Create your own team for your currency
+
+- You can give people permission to mint, rename and/or deposit ores to your currency
+
+## Highly customizable
+
+- This plugin allows you to fiddle with it's config even letting you set item prices with a command /currencies ore !
 
 ## Develop your own extension and plugins based on this one using the CurrenciesAPI !
 
