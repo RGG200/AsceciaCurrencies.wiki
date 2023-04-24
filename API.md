@@ -64,8 +64,24 @@
 ### currency.reloadConfig(sender s)
 - Shows the balance of the player with every currency.
 
-### currency.ore(String ore, sender s)
+### currency.setOrePrice(String ore, sender s)
 - sets ore prices.
 
 ### currency.language(String language, sender s)
 - sets language.
+
+### currency.addTeamMember(CommandSender s, String name)
+
+- Adds team member to currency if author
+
+### currency.removeTeamMember(CommandSender s, String name)
+
+- Remove team member from currency if author
+
+### currency.setTeamMemberPermission(CommandSender s, String name, String Permission, Boolean allowordeny)
+
+- Allows author to set a player's permissions within the author's currency
+
+### currency.teamList(CommandSender s, String name)
+
+- Allows player to see the team list of a currency
