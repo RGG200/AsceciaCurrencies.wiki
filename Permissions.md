@@ -25,6 +25,9 @@
 #### asceciacurrencies.player.top
 - Allows the player to see the leaderboard
 
+### asceciacurrencies.player.team
+- Allows the player to manage the currency's team
+
 ### for admins
 #### asceciacurrencies.admin.forcemanage
 - Allows you to forcebly delete a currency ( later it will allow you to create multiple currencies )
