@@ -1,5 +1,7 @@
 # Currencies Commands
 
+## Tip: instead of using /currencies every time you can use the aliases /c or /cu !
+
 ### /currencies create (name)
 - This command allows you to create you own currency.
 
