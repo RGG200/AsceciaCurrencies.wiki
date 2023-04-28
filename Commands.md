@@ -41,7 +41,7 @@
 - Reload the config !
 
 
-### /currencies language (name) 
+### /currencies config language (name) 
 
 - Change Language, Change de Langue ! (list of languages: en-us, fr-FR, es-ES)
 
@@ -49,10 +49,13 @@
 
 - Leaderboard !
 
-### /currencies ore (name) (value)
+### /currencies config ore (name) (value)
 
 - Change the ores' prices with this (list of ores: (iron/gold)_(nugget/ingot), (iron/gold/coal/diamond/netherite)_block, netherite_scrap)
 
-### /currencies team (add/remove) (player name), /currencies team set (player name) (permission) (true/false), /currencies team list (currencyname)
+### /currencies team (add/remove) (player name)
+###/currencies team set (player name) (permission) (true/false)
+###/currencies team list (currencyname)
+###/currencies team (leave/join)
 
 - Allows you to manage the team of your currency
