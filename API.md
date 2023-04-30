@@ -70,18 +70,30 @@
 ### currency.language(String language, sender s)
 - sets language.
 
-### currency.addTeamMember(CommandSender s, String name)
+### team.addTeamMember(CommandSender s, String name)
 
 - Adds team member to currency if author
 
-### currency.removeTeamMember(CommandSender s, String name)
+### team.inviteMember(CommandSender s, String name)
 
-- Remove team member from currency if author
+- Adds team member to currency if author
 
-### currency.setTeamMemberPermission(CommandSender s, String name, String Permission, Boolean allowordeny)
+### team.kickTeamMember(CommandSender s, String name)
+
+- kicks team member from currency if author
+
+### team.setTeamMemberPermission(CommandSender s, String name, String Permission, Boolean allowordeny)
 
 - Allows author to set a player's permissions within the author's currency
 
-### currency.teamList(CommandSender s, String name)
+### team.inviteMember(CommandSender s, String playername)
 
-- Allows player to see the team list of a currency
+- Allows player to invite others
+
+### team.leaveTeam(CommandSender s)
+
+- Allows player to leave his team
+
+### team.getTeamMemberPermissions(CommandSender s, String playername)
+
+- Allows to see the player's permission in a team
