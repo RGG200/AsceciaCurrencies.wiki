@@ -54,8 +54,11 @@
 - Change the ores' prices with this (list of ores: (iron/gold)_(nugget/ingot), (iron/gold/coal/diamond/netherite)_block, netherite_scrap)
 
 ### /currencies team (add/remove) (player name)
-###/currencies team set (player name) (permission) (true/false)
-###/currencies team list (currencyname)
-###/currencies team (leave/join)
+
+### /currencies team set (player name) (permission) (true/false)
+
+### /currencies team list (currencyname)
+
+### /currencies team (leave/join)
 
 - Allows you to manage the team of your currency
