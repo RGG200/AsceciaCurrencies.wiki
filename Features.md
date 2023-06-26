@@ -19,6 +19,8 @@
 
 - In addition to that the more your currency is exchanged the higher its power is gonna be. Although it's a double edge sword, as if you mint to much currency the value is going too plummet and if people withdraw their amounts of your currency to quickly the same thing is going to happen. So be careful !
 
+- You can even convert your currency with another !
+
 ## See all the other currencies and their stats !
 
 - You can indeed see information about a currency or even look at a list of all currencies in your server !
