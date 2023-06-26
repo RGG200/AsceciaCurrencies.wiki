@@ -25,8 +25,11 @@
 #### asceciacurrencies.player.top
 - Allows the player to see the leaderboard
 
-### asceciacurrencies.player.team
+#### asceciacurrencies.player.team
 - Allows the player to manage the currency's team
+
+#### asceciacurrencies.player.convert
+- convert currencies
 
 ### for admins
 #### asceciacurrencies.admin.forcemanage
@@ -41,6 +44,8 @@
 #### asceciacurrencies.admin.ore
 - Change the ores' prices !
 
+#### asceciacurrencies.admin.wallet
+- see others' wallet
 
 ## Pro tip
 - Instead of typing every permission manually if you want the player to have all the player permissions just put asceciacurrencies.player.*
