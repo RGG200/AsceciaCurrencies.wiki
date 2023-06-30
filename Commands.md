@@ -63,6 +63,4 @@
 
 ### /currencies give-ownership (name) (player)
 
-### /currencies convert (currency 1) (currency 2) (amount)
-
 - Allows you to manage the team of your currency
