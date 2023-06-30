@@ -28,9 +28,6 @@
 #### asceciacurrencies.player.team
 - Allows the player to manage the currency's team
 
-#### asceciacurrencies.player.convert
-- convert currencies
-
 ### for admins
 #### asceciacurrencies.admin.forcemanage
 - Allows you to forcebly delete a currency ( later it will allow you to create multiple currencies )
