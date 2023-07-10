@@ -18,6 +18,12 @@
 
 - for more information about config files and how to use them go to [This link](https://www.spigotmc.org/wiki/config-files/) and do additionnal research.
 
+### currency.add(Player p, String name, double amount);
+- Adds a certain amount of currency to a player
+
+### currency.remove(Player p, String name, double amount);
+- removes a certain amount of currency to a player
+
 ### currency.create(Player p, String name)
 - Creates a currency, name is the name of the currency.
 
@@ -35,6 +41,10 @@
 
 ### currency.pay(Player p, Player target, String name, double amount)
 - Transfers money from player to player
+- Target is the player receiving money.
+
+### currency.payOffline(Player p, OfflinePlayer target, String name, double amount)
+- Transfers money from player to player even if target is offline
 - Target is the player receiving money.
 
 ### currency.remove(Player p, double amount)
