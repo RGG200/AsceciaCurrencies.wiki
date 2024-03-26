@@ -14,7 +14,7 @@
 ### /currencies deposit
 - Hold ores in your hand an this command will deposit these ores to your currency !
 
-### /currencies mint (amount)
+### /currencies mint (name) (amount)
 - This command allows you to mint a certain amount of currency for people to exchange !
 ### /currencies pay (player) (name) (amount)
 - It's good and all having a currency but it's better when you can buy stuff with it ! am I not right ? Well... Anyway, just use this command and you'll be buying stuff from other players in no time !
