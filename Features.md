@@ -3,23 +3,23 @@
 
 ## Create your own currencies !
 
-- Instead of exchanging stuff with gold, iron or with dollars, create your own currency and use it to exchange stuff with instead !
+- Instead of exchanging stuff with gold, iron or with dollars, create your own currency and use it to trade instead !
 
 ## Manage your currency
 
-- With currencies you have a certain level of control over how much money is circulating as you are the only one able to mint some of your currency
+- With currencies you have a certain level of control over how much money is circulating as you are the manager of your currency. You can also choose who is able to mint some of your currency !
 
-- To keep the power of your currency up you need to deposit ores for your currency. Don't worry you can get your ores back by withdrawing them.
+- To keep the power of your currency up you need to deposit ores for your currency. You can get your ores back by withdrawing them.
 
-- Don't want your currency anymore ? just delete it ! Don't worry it'll give all of the ores contained within back to you ( in the order: diamond block, emerald block, gold block, diamond, emerald, gold ingot, iron ingot )
+- Don't want your currency anymore ? just delete it ! You will get the value of it back in materials ( Depending on what you put in your config file )
 
 ## Exchange Currencies easily with others !
 
 - You can pay other players with a currency ! This can create dynamic and diverse local and global economies in your Minecraft server !
 
-- In addition to that the more your currency is exchanged the higher its power is gonna be. Although it's a double edge sword, as if you mint to much currency the value is going too plummet and if people withdraw their amounts of your currency to quickly the same thing is going to happen. So be careful !
+- In addition to that the more your currency is exchanged the higher its power is going to be. Although it can be a double edge sword, as if you mint too much currency the value is going to plummet and if people withdraw their amounts of your currency to quickly the same thing is going to happen. So be careful !
 
-- You can even convert your currency with another !
+- You can even convert your currency with another by giving a certain amount of currency to another player who has the currency your looking to convert to !
 
 ## See all the other currencies and their stats !
 
@@ -31,7 +31,7 @@
 
 ## Highly customizable
 
-- This plugin allows you to fiddle with it's config even letting you set item prices with a command /currencies ore !
+- This plugin allows you to fiddle with its configuration files even letting you set items' values with a command !
 
 ## Develop your own extension and plugins based on this one using the CurrenciesAPI !
 
