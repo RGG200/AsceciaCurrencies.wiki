@@ -40,6 +40,8 @@
 
 #### asceciacurrencies.admin.ore
 - Change the ores' prices !
+#### asceciacurrencies.admin.mintmaterial
+- Change the ores' mint values !
 
 #### asceciacurrencies.admin.wallet
 - see others' wallet
