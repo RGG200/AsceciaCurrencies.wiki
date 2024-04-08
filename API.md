@@ -75,7 +75,10 @@
 - Shows the balance of the player with every currency.
 
 ### currency.setOrePrice(String ore, sender s)
-- sets ore prices.
+- sets an ore's price.
+
+### currency.setMintMaterialPrice(String ore, sender s)
+- sets an ore's mint value.
 
 ### currency.language(String language, sender s)
 - sets language.
