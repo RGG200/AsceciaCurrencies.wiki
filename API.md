@@ -1,10 +1,21 @@
 # Description
 
-- I wanted to make this plugin easy to use and easy to make extensions for developers. So i made this API for it. Please leave feedback if you decide to use this API so i can make it better for you and everyone :) !
+- I wanted to make this plugin easy to use and easy to make extensions for developers. So i made this API for it. Please leave feedback if you decide to use this API so I can make it better for you and everyone :) !
 
 # Setup
 
-- First download the plugin then put the jar file in your project.
+## For maven users
+`<dependency>
+  <groupId>com.github.RGG200</groupId>
+  <artefactId>AsceciaCurrencies</artefactId>
+<version>main-SNAPSHOT</version>`
+
+## For gradle users:
+GroupId: com.github.RGG200
+ArtefactId: AsceciaCurrencies
+Version: main-SNAPSHOT
+
+## Using
 - then when making a class that uses the API write this line of code: ```import me.rgn.asceciacurrencies.CurrenciesAPI.*;```
 - Finally write this line of code: ```CurrenciesAPI (insert name here) = new CurrenciesAPI();```
 - and you should be go to go !
