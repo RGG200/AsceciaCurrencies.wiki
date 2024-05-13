@@ -25,8 +25,7 @@ Version: main-SNAPSHOT
 - Disclamer: put (CurrenciesAPI/whatever the name of your instance is). for these methods like this `cAPI.currency.create(p, "oku");`
 
 ## For Configs
-- the plugin has 3 custom configuration files currenciesConfig, playersConfig and languageConfig. to access them just put `cAPI.configname.` for exemple
-
+- the plugin has 3 custom configuration files currenciesConfig, playersConfig and languageConfig. to access them just put `cAPI.configname.` for exemple just use `configname.setup()` whenever you want to access one.
 - for more information about config files and how to use them go to [This link](https://www.spigotmc.org/wiki/config-files/) and do additionnal research.
 
 ### currency.add(Player p, String name, double amount);
