@@ -26,7 +26,7 @@
 - This is gonna give you a list of all currencies available !
 
 ### /currencies wallet (player)
-- Want to know how much of each currency you own ? No problem ! Just use this and it'll show you everything right away !
+- Want to know how much of each currency you own ? No problem ! Just use this and it'll show you everything right away and you can finally flex the dabloons you have in front of everyone by making a screenshot :p. 
 
 ### /currencies withdraw (currency's name) (amount)
 - Getting low on ores and want to get some back ? Just use this command and it will give you iron nuggets according to the value of the currency and the amount you put in.
