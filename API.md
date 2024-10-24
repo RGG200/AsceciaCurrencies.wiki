@@ -25,7 +25,7 @@ Version: main-SNAPSHOT
 - Disclamer: put (CurrenciesAPI/whatever the name of your instance is). for these methods like this `cAPI.currency.create(p, "oku");`
 
 ## For Configs
-- the plugin has 3 custom configuration files currenciesConfig, playersConfig and languageConfig. to access them just put `cAPI.configname.` for exemple just use `configname.setup()` whenever you want to access one.
+- the plugin has 3 custom configuration files currenciesConfig, playersConfig and languageConfig. to access them just put `cAPI.configname.setup()` whenever you want to access one.
 - for more information about config files and how to use them go to [This link](https://www.spigotmc.org/wiki/config-files/) and do additionnal research.
 
 ### currency.add(Player p, String name, double amount);
@@ -43,11 +43,11 @@ Version: main-SNAPSHOT
 ### currency.delete(Player p, String name)
 - Deletes a currency if you are the author.
 
-### currency.deposit(Player p)
-- Deposits an amount of ores that the player's holding.
+### currency.deposit(Player p,String currencies, double itemamount)
+- Deposits an amount of ores that the player's holding into a chosen currency if the player has the permission (by the currency's owner) to do so.
 
-### currency.mint(Player p, double amount)
-- Creates a certain amount of currency.
+### currency.mint(Player p,String currencies, double amount, double ia);
+- Creates a certain amount of currency (requires the player to be holding a certain amount of material) if the player has the permission to do so.
 
 ### currency.pay(Player p, Player target, String name, double amount)
 - Transfers money from player to player
@@ -62,9 +62,6 @@ Version: main-SNAPSHOT
 
 ### currency.rename(Player p, String newName)
 - Renames a currency
-
-### currency.add(Player p, double amount)
-- Gives an amount of currency to the player.
 
 ### currency.info(Player p, String name)
 - Shows info to the player about a currency.
@@ -95,27 +92,23 @@ Version: main-SNAPSHOT
 
 ### team.addTeamMember(CommandSender s, String name)
 
-- Adds team member to currency if author
+- Adds team member to currency if the owner has invited them.
 
 ### team.inviteMember(CommandSender s, String name)
 
-- Adds team member to currency if author
+- requires owner status
 
 ### team.kickTeamMember(CommandSender s, String name)
 
-- kicks team member from currency if author
+- requires to be the owner of the currency
 
 ### team.setTeamMemberPermission(CommandSender s, String name, String Permission, Boolean allowordeny)
 
-- Allows author to set a player's permissions within the author's currency
-
-### team.inviteMember(CommandSender s, String playername)
-
-- Allows player to invite others
+- Allows author to set a player's permissions within the owner's currency
 
 ### team.leaveTeam(CommandSender s)
 
-- Allows player to leave his team
+- The method makes the sender leave his team (if he is in one)
 
 ### team.getTeamMemberPermissions(CommandSender s, String playername)
 
