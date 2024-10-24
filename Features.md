@@ -1,5 +1,5 @@
 ## A multilungual plugin
-- You can chose between english and french for the language of the plugin ( english default ) just go in the languageconfig.yml and set language to en-us or fr-FR
+- You can chose between english, spanish and french for the language of the plugin ( english default ) just go in the languageconfig.yml and set language to en-us, es-ES or fr-FR
 
 ## Create your own currencies !
 
