@@ -6,7 +6,7 @@
 - This command allows you to create you own currency.
 
 ### /currencies rename (currency's name)
-- Renames a currency
+- Renames a currency.
 
 ### /currencies delete (currency's name)
 - This one allows you to delete your currency.
@@ -51,7 +51,7 @@
 
 ### /currencies config language (name) 
 
-- Change Language, Change de Langue ! (list of languages: en-us, fr-FR, es-ES)
+- Change Language, Change de Langue, Cambia la lengua ! (list of languages: en-us, fr-FR, es-ES).
 
 ### /currencies top (currency) (page)
 
@@ -62,7 +62,7 @@
 - Change the ores' prices with this (list of ores: (iron/gold)_(nugget/ingot), (iron/gold/coal/diamond/netherite)_block, netherite_scrap.
 
 ### /currencies config mint-material (material) (value)
-- Change the ores' mint values with this (list of ores: (iron/gold)_(nugget/ingot), (iron/gold/coal/diamond/netherite)_block, netherite_scrap
+- Change the ores' mint values with this (list of ores: (iron/gold)_(nugget/ingot), (iron/gold/coal/diamond/netherite)_block, netherite_scrap.
 
 ### /currencies team (add/remove) (player name)
 
@@ -74,4 +74,8 @@
 
 ### /currencies give-ownership (currency's name) (player)
 
-- Allows you to manage the team of your currency
+- Allows you to manage the team of your currency.
+
+### /currencies convert request/accept (player) (currencyfrom) (currencyto) (amountcurrencyfrom)
+
+- This command is for exchanging an amount of some currency for an amount of some other currency.
